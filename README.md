@@ -1,4 +1,4 @@
-# Customer Churn Prediction API 
+# Customer Churn Prediction API
 
 A complete Machine Learning project that predicts whether a bank customer is likely to churn (leave) or not — from EDA all the way to deployment with FastAPI. Built in a production-ready style, meaning this isn't just a notebook, it's a fully structured pipeline.
 
@@ -9,7 +9,7 @@ The project predicts customer churn probability based on demographic and financi
 ## Project Structure
 
 ```
-churn-project/
+Churn-Classification-API/
 │
 ├── artifacts/                 # Training outputs (model & preprocessor)
 │   ├── churn-tuning/           # Keras Tuner results (Hyperparameter Search)
@@ -19,7 +19,7 @@ churn-project/
 ├── data/                      # Training data (churn2.csv)
 │
 ├── notebooks/
-│   └── nootbook.ipynb          # Notebook with all EDA/training experiments
+│   └── notebook.ipynb          # Notebook with all EDA/training experiments
 │
 ├── utils/
 │   ├── config.py                # Project settings
